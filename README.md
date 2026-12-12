@@ -1,4 +1,4 @@
-# Radial Scroll & Walk (test build)
+# Radial Scroll & Walk
 
 [![Total Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-RadialScrollWalk/total.svg?label=total%20downloads)](https://github.com/leatherneck6017/TLD-RadialScrollWalk/releases)
 [![Latest Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-RadialScrollWalk/latest/total.svg?label=latest%20downloads)](https://github.com/leatherneck6017/TLD-RadialScrollWalk/releases/latest)
