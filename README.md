@@ -28,6 +28,10 @@ Find them in OPTIONS > MOD SETTINGS > RADIAL SCROLL & WALK.
 - **Previous page key** and **Next page key**: optional keys for flipping pages. None by default.
 - **Walk while radial is open**: lets you walk while the radial is open. Keyboard and mouse only.
 
+## Compatibility
+- Works with Walk While Eating, so you can keep walking after eating from the radial.
+- Works with TinyTweaks' Pause On Radial. Game time slows way down while the radial is open, so you'll walk in slow motion.
+
 ## Installation
 <details><summary>Instructions</summary>
 
