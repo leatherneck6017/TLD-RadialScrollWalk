@@ -45,7 +45,8 @@ namespace RadialScrollWalk
             {
                 // an unreadable json would leave us with no settings, so start fresh
                 MelonLoader.MelonLogger.Warning("Couldn't read RadialScrollWalk.json, resetting to defaults: " + e.GetBaseException().Message);
-                File.Delete(Path.Combine(dir, "RadialScrollWalk.json"));
+                if (File.Exists(Path.Combine(dir, "RadialScrollWalk.json")))
+                    File.Delete(Path.Combine(dir, "RadialScrollWalk.json"));
                 s = new RadialScrollWalkSettings();
             }
             s.AddToModSettings("RADIAL SCROLL & WALK");
