@@ -5,6 +5,8 @@
 
 Two small upgrades for the radial menu in The Long Dark: flip through pages when a category has more items than fit, and keep walking while the radial is open.
 
+Check out [Lithar's showcase video](https://www.youtube.com/watch?v=wi-HU-6LTBk) to see it in action.
+
 The FOOD, DRINK and FIRST AID radials only have room for a handful of items, and anything past that just doesn't show up. This mod splits the list into pages you can flip through with the mouse wheel, so every item is reachable. It also lets you keep moving with the movement keys while you pick something, instead of stopping dead every time you open the radial.
 
 ## Features
